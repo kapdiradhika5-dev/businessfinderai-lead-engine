@@ -4,6 +4,7 @@ address:aarogya pharmacy|kulpi road jaynagar majilpur
 address:adalia boutique|vinayaka layout main road bangalore
 address:adidas|sardar patel marg civil lines prayagraj
 address:advanced eye care clinic|malharganj laxmi building indore indore
+address:agrawal life line hospital and trauma centre blood bank|kamdhenu nagar agra road
 address:ahmcvl|ghzh panki road sh33 daltonganj
 address:ajay|ponnamgode karakkurussi road karakurussi
 address:ajit khalsa dhaba|chattarpur main road
@@ -51,6 +52,7 @@ address:bkg malda eye hospital|gour road mokdompur near bimla das statue
 address:black store|alwar
 address:block development office purushottampur|college square ganjam purushottampur
 address:bluskin|0 12
+address:boston co|1018 tdi connaught plaza sas nagar
 address:c n k hospital p ltd|i e nagar p o madukkamoodu changanassery
 address:cafe anu s|opposite ambai residency
 address:car audioz group|g5cx vr revathy complex civil lines rd west fort asvary nagar sreenagar colony kerala thrissur
@@ -61,6 +63,7 @@ address:chc gairsain|gairsain khadun laga gawali
 address:choutapally government hospital|hanuman statue choutapally
 address:city dental care|24 vivekananda colony
 address:co operative bank|vazhichal road trivandrum
+address:ctt transportation office|n9 1 middle circle connaught place new delhi new delhi
 address:cuba thamarassery|quilandy thamarassery edavanna road thamarassery
 address:d c s catering services|64 chamrajpet 5th main road
 address:darbar organic hotel|rani chori motor road chamba
@@ -83,6 +86,7 @@ address:dr hari har roy clinic|16 1 kshetra mitra lane salkia golabari
 address:dr mahesh shah clinc|49 12 patnipura square indore
 address:dr s k bichuliya clinic|2 a ganga nagar dhar road indore
 address:dr sarika jayaswal|shop no 02 near silver wings anand bazar in front of axis bank khajrana main road indore
+address:dr sarkar day eye care|astha apartment surendranath road nabapally barasat
 address:dr suhas bande|nandlalpura indore indore
 address:elite education and immigration|122 amloh khanna road scf 12 gtb market ludhiana khanna
 address:excise range office mala|1st floor kodakara kodungallur road vadama
@@ -90,6 +94,7 @@ address:fiction jam room and recording studio|1st floor best bus depot building 
 address:franklin s best bakery|380 3a nagalamman nagar ranipet tiruttani road arakkonam
 address:friends curry point|opposite sivalayam lam
 address:fruit crush cafe|in front of nagpur hospital beside satyam restaurant raisen road patel nagar bhopal m p bhopal
+address:ganatra s dental care|19 hill road mumbai
 address:gauribidanur town police station|gauribidanur
 address:general hospital blood bank karnal|old court road karnal
 address:general hospital blood bank morbi|general hospital morbi rajkot
@@ -114,12 +119,16 @@ address:hospital aat|kanya shala cricket ground aat doji fliya
 address:hotel moon light|49 5th cross 4th main malleshwaram bangalore
 address:indian oil petrol pump|vijay nagar main road indore
 address:insaf textiles tailoring shop|seaport airport road ernakulam kochi
+address:isprout business centre|sohini tech park financial district nanakramguda hyderabad
 address:itadara|opposite khodiyar mata mandir at itadara boru road
+address:jahangirpuri walon ki dukan|481 bhalaswa dairy delhi
+address:jeans collection|paschim darwaza
 address:jesus mary hospital blood bank|barapali sambalpur
 address:juice time|463 dr dadasaheb bhadkamkar marg mumbai
 address:k s store|keloth
 address:kashish general store|g 14
 address:kasturba hospital bhel blood bank|bhel bhopal
+address:kataria eye and ent hospital|212 mahavir marg gujral nagar
 address:kawardha district hospital blood bank|civil surgeon district hospital kawardha
 address:kubra maternity and nursing home|no 26 10 bismillanagar btm layout 1st stage bangalore
 address:kudla beach|73 kantha complex dr rajkumar road 3rd stage rajajinaga bangalore
@@ -132,9 +141,12 @@ address:lk footwear|lk footwear tilak road aurangabad
 address:m n kote chc|m n kote
 address:m s motors|hyderabad
 address:m s suchirayu healthcare limited blood bank|sy no 28 8 11 m timmasagara jalavi garden off gokul road
+address:maha lakshmi tiffin room|dvg road gandhi bazaar basavanagudi bangalore
 address:mallur police station|mallur salem
+address:mathur police station|alathur kancheepuram kancheepuram
 address:mediplus hospital and research centre|166 nyay nagar main road sukhliya
 address:metro hospital and heart institute s blood bank|sector 12
+address:mio amore|105 grand trunk road
 address:moriya civil hospital|near water tank moriya on mumanvas road
 address:mr palli police station|balijagadda tirupathi chittoor
 address:murti health care pvt ltd|44 a saket
@@ -145,6 +157,7 @@ address:orcha homestay|chungam road
 address:palakol voluntary blood bank|d no 47 1 12 2c 1st floor beside chamber of commerce building srinivasa deluxe
 address:pangna phc|pangna
 address:panna sweets|brahmo samaj road
+address:perfect care unisex salon and academy|hig 1 453 sector 1 ddu nagar chhattisgarh raipur
 address:petrol pump|chikani alwar raj
 address:phc amruthaluru|guntur
 address:phc boduluru|boduluru village ending
@@ -154,16 +167,19 @@ address:phc kurawar|primary health center
 address:phc paldi|mahilpur phagwara road near punjab national bank vpo paldi
 address:phc pamarru|opp zpp school pamarru
 address:phc thimmampalli|7 197a
+address:platinum dental care|113 114 geeta nagar main road indore indore
 address:playboy beer garden zirakpur|5th floor the summit zirakpur adjoining palms banquet chandigarh delhi highway sas nagar punjab zirakpur
 address:primary health centre veeravalli|near nh 16 veeravalli
 address:prime minister jan aushadhi kendra pmbi|p187 cit road
 address:punchiri dental clinic|parakadavil buildings opp no 1 private bus stand kavala changanassery kottayam opp no 1 private bus stand changanacherry
 address:qsan sanitarywares and cp fittings kakkanad|infopark express way ernakulam kochi
 address:queen cosmetics|77 paltan bazar
+address:raghu gastero liver clinic|above devisree jewellers thumu murali patel complex moosapet hyderabad
 address:rainbow blood bank|3rd floor 282 rainbow diagnostic services central bazar road ramdas peth nagpur
 address:raj medical store|17 nandlalpura main road rajwada indore indore
 address:raj pollution testing centre|edappally pukkattupady road ernakulam kochi
 address:rajveer collection|shop no 21 shri krishna nagar sagar co operative housing society bavdhan pune
+address:raksha hospital|beside udpi hotel shanti nagar sircilla
 address:ravi cardiac and diabetic care center|gbc road opp bank of india ponnur
 address:ravi laundary drycleaner|sr no 28 4 3 1 9
 address:reenix sports india pvt ltd|101 7th cross 11th main rd bhadrappa layout prakash nagar rajaji nagar bangalore
@@ -202,6 +218,7 @@ address:sunil service station|agra bombay road indore
 address:sunny s dental dtc office thrissur|ayyanthole
 address:suraj electricals|samaspur main road gurugram samaspur village
 address:taluk supply office pathanapuram|17 1311 pathanapuram
+address:taluk supply office|pathanamthitta kanjirapally
 address:tara bhutanese restaurant|3a majnu ka teela
 address:thai moogambigai blood bank and clinical laboratory|no 3 ground floor northern side javahar cross street gandhi nagar
 address:thalassery restaurant|chandra layout marathahalli bengaluru bangalore
@@ -231,12 +248,15 @@ email:city dental care|drmeghkunwarsingh@gmail.com
 email:darbar organic hotel|darbarorganichotel@gmail.com
 email:dharti voluntary blood bank|visu_super@rediffmail.com
 email:district veterinary centre thrissur|dvctsr.ahd@kerala.gov.in
+email:ganatra s dental care|ganatrasdentalcare@gmail.com
 email:general hospital blood bank karnal|rbtcghknl@gmail.com
 email:gesmo|gogesmo@gmail.com
 email:goethe institut indien|info@chennai.goethe.org
 email:government b d k hospital blood bank|bloodbankjhunjhunu@gmail.com
 email:government medical college hospital blood bank tiruvannamalai|bloodbank90@gmail.com
 email:guru hair decoration|guruprasadkanajikar@gmail.com
+email:hangry eye|aakashdeepmanali@yahoo.in
+email:isprout business centre|info@isprout.in
 email:kawardha district hospital blood bank|dhkawardha@gmail.com
 email:kothi heritage inn|info@thekothiheritage.com
 email:lions club of visakhapatnam blod bank trust|lionsbloodbankvsp@gmail.com
@@ -247,21 +267,25 @@ email:shanti|hotelshantibgaya@gmail.com
 email:sub district rural hospital blood bank|ms.sdhaheri@gmail.com
 email:sunny s dental dtc office thrissur|dtctcr.mvd@kerala.gov.in
 email:taluk supply office pathanapuram|tsopathanapuram@gmail.com
+email:taluk supply office|tsokjply@gmail.com
 email:thakur sports|niteshthakur7march@gmail.com
 email:the chocolate confectionery|thechocolateconfectionery@gmail.com
 email:thekkumpuram residency|tpmresidency@gmail.com
 email:unique honda|uniquehonda2009@gmail.com
 email:v t thakur memorial rotary blood bank|lionvtrajkumarpnjf@hotmail.com
 email:vasantha maaligai stainless steel showroom|mathanm.vm@gmail.com
+node/10048130579
 node/10080050121
 node/10114460902
 node/10261057845
 node/10278470291
+node/10300636344
 node/10603336953
 node/10648144248
 node/10679814695
 node/10721000650
 node/107291175
+node/10738652405
 node/10750480653
 node/10755643239
 node/10817732043
@@ -269,9 +293,13 @@ node/10817742825
 node/10826945903
 node/10889463922
 node/10889899257
+node/10939765852
+node/11050547948
 node/11056199598
 node/11122258435
+node/11124246901
 node/11178147826
+node/11202104366
 node/11235990464
 node/11236499287
 node/11259041845
@@ -279,6 +307,7 @@ node/11273946564
 node/11330988300
 node/11335004158
 node/11335282454
+node/11342048111
 node/11361146144
 node/11413612138
 node/11478656275
@@ -327,6 +356,7 @@ node/12991107406
 node/12991120404
 node/12991194079
 node/12993612753
+node/12993625010
 node/12993626270
 node/12993628965
 node/12993639032
@@ -334,14 +364,19 @@ node/12993640845
 node/12993650530
 node/12993655940
 node/12993878513
+node/13018929778
 node/13040340835
 node/13092039489
 node/13094360796
+node/13107719169
 node/1313805176
 node/1313805177
 node/1313805178
 node/1313805179
 node/1313805181
+node/13176652384
+node/13176793094
+node/13227533998
 node/13237913209
 node/13270091746
 node/13302744602
@@ -394,6 +429,7 @@ node/14289153000
 node/1429887846
 node/1429922824
 node/14314893308
+node/14315479159
 node/14334895545
 node/14335622996
 node/1435298923
@@ -949,6 +985,7 @@ node/324219399
 node/324834915
 node/324863709
 node/324865364
+node/3378125118
 node/3675002302
 node/3808120918
 node/3895481654
@@ -968,6 +1005,8 @@ node/4444204034
 node/4445192190
 node/4445200414
 node/4445212951
+node/4445303925
+node/4445425089
 node/4446322676
 node/4446350980
 node/4446366788
@@ -980,9 +1019,11 @@ node/4488045269
 node/4488136102
 node/4488145512
 node/4490312589
+node/4567573189
 node/4578929190
 node/4618729289
 node/4676023589
+node/4717746392
 node/4764517991
 node/484213381
 node/4885223275
@@ -1016,6 +1057,7 @@ node/6202702682
 node/62028174
 node/6202835047
 node/62069903
+node/6207001685
 node/6207031003
 node/6207266537
 node/6207573923
@@ -1035,12 +1077,14 @@ node/631823300
 node/632066507
 node/6341186789
 node/6342974655
+node/6352370686
 node/6376274323
 node/6376772080
 node/6387976373
 node/6474490785
 node/6561135857
 node/6584239887
+node/6593421964
 node/6611958497
 node/6715886146
 node/6749327559
@@ -1050,6 +1094,8 @@ node/6778922529
 node/6778998161
 node/6779101955
 node/6811749007
+node/6811749167
+node/6830428517
 node/6882713319
 node/6884775498
 node/6885045774
@@ -1067,6 +1113,7 @@ node/6895218092
 node/6896399478
 node/6897674835
 node/6897687985
+node/6902109738
 node/6903002867
 node/6915019761
 node/6926494062
@@ -1082,11 +1129,13 @@ node/7028720845
 node/7036150343
 node/7037707168
 node/7066497233
+node/7071466623
 node/7071683927
 node/7072638951
 node/7074329090
 node/7095366142
 node/7101862014
+node/7103908037
 node/7106625135
 node/7108297731
 node/7112621885
@@ -1099,6 +1148,7 @@ node/7116293104
 node/7122178488
 node/7127949316
 node/7132099625
+node/7132414593
 node/7138493178
 node/7138493238
 node/7138534308
@@ -1157,6 +1207,7 @@ node/7865991261
 node/7866217281
 node/8000595583
 node/8006086642
+node/8012555203
 node/8065347542
 node/8066266609
 node/8095658232
@@ -1216,6 +1267,7 @@ phone:a to z tools center|919848459277
 phone:adaptor hub|919650218917
 phone:adora bakery hotel catering|919947527430
 phone:advanced eye care clinic|9425316626
+phone:agrawal life line hospital and trauma centre blood bank|5652430857
 phone:ajit khalsa dhaba|911126801804
 phone:akshaya|91995383474
 phone:almarain cool hot bar|917034566816
@@ -1245,6 +1297,7 @@ phone:bismi medicals|04373242024
 phone:bismillah mini mart|919866547940
 phone:bkg malda eye hospital|3512256307
 phone:bluskin|08040911488
+phone:boston co|919463649731
 phone:c n k hospital p ltd|914812722888
 phone:cafe anu s|919881304050
 phone:cake and celebration|917057362742
@@ -1255,6 +1308,7 @@ phone:chat bazar chowpati the lake side cafe|919623917400
 phone:chc gairsain|1363268140
 phone:choutapally government hospital|8673286422
 phone:city dental care|918962823761
+phone:ctt transportation office|919811259087
 phone:d c s catering services|919740513656
 phone:darbar organic hotel|9910364826
 phone:dechatholon|08904241851
@@ -1269,9 +1323,12 @@ phone:dhunadara phc|02699285332
 phone:digital point electronics service centre|9048892123
 phone:dispensary ghanahatti|1772775901
 phone:district hospital blood bank azamgarh|9719429909
+phone:divyaanshika home needs|919490393933
+phone:dn discount pharmacy|918447890984
 phone:dr ankit kothari clinic|919752218506
 phone:dr hari har roy clinic|3326659094
 phone:dr sarika jayaswal|9826241007
+phone:dr sarkar day eye care|9432640837
 phone:dr suhas bande|07312612518
 phone:durson furniture|918250943891
 phone:elegant steel|919800814610
@@ -1283,6 +1340,7 @@ phone:fish curry rice|918446018133
 phone:franklin s best bakery|917708832301
 phone:friends curry point|9959897185
 phone:fruit crush cafe|919109579103
+phone:ganatra s dental care|919867440803
 phone:gauribidanur town police station|918155286720
 phone:general hospital blood bank karnal|1842268899
 phone:general store 1|9874512652
@@ -1305,6 +1363,9 @@ phone:guntur cheneta vastralayam|919441465683
 phone:guru hair decoration|9986647898
 phone:guru nanak store|919990132108
 phone:halal food|918688255433
+phone:hangry eye|919418266536
+phone:haya boutique|919288887474
+phone:healing hastha physiotherapy clinic|8121197177
 phone:hema jewellers|918448448741
 phone:hidden hair beauty salon|918848651607
 phone:hk furniture and interior|9108408858770
@@ -1314,12 +1375,15 @@ phone:hotel gowri shankar|919848345335
 phone:hotel moon light|08023442993
 phone:indian oil petrol pump|07312573322
 phone:insaf textiles tailoring shop|919847754502
+phone:isprout business centre|08464999920
 phone:itadara|2763274095
+phone:jeans collection|917549921576
 phone:jesus mary hospital blood bank|6632545606
 phone:juice time|917045111122
 phone:k s store|919747820063
 phone:kashish general store|919643424271
 phone:kasturba hospital bhel blood bank|7552505304
+phone:kataria eye and ent hospital|09914600666
 phone:kubra maternity and nursing home|919844456346
 phone:kudla beach|08032409844
 phone:lasam super market|9346234056
@@ -1328,22 +1392,27 @@ phone:lekshmi edibles|9633232731
 phone:life line blood bank ghaziabad|1202793989
 phone:lk footwear|918446844644
 phone:longpuighat police station|9485495295
+phone:m g traders|917076116845
 phone:m n kote chc|08131235551
 phone:m s motors|919959200600
 phone:m s suchirayu healthcare limited blood bank|8362239000
+phone:maha lakshmi tiffin room|08022906305
 phone:mahir|919967002223
 phone:mallur police station|914272422239
+phone:mathur police station|04427537728
 phone:maulana abul kalam azad institute of asian studies|03323356629
 phone:mayura bhuvaneshwari hotel|918394241574
 phone:mediplus hospital and research centre|07312555888
 phone:meena studio|919431042955
 phone:mia by tanishq|919819828395
+phone:mio amore|9674749746
 phone:mobile repairing|919832668846
 phone:moriya civil hospital|02739263010
 phone:mr palli police station|918772289014
 phone:my look beauty parlour|919972515553
 phone:neetu makeup studio|917830389729
 phone:neuro clinic|04426164055
+phone:nilgiri s|04428290119
 phone:onkar stationary|91989901182
 phone:orcha homestay|919946812824
 phone:padipura menatheril|919495162304
@@ -1351,6 +1420,7 @@ phone:palakol voluntary blood bank|08814222678
 phone:pangna phc|1907225000
 phone:panna sweets|913323979255
 phone:paralad anganwadi|919645233632
+phone:perfect care unisex salon and academy|09179902255
 phone:petrol pump|919799970888
 phone:phc boduluru|8864244088
 phone:phc doddamettikurke|08174251705
@@ -1359,6 +1429,7 @@ phone:phc kurawar|07375244666
 phone:phc paldi|1882242142
 phone:phc pamarru|8857257043
 phone:phc thimmampalli|850272712
+phone:platinum dental care|9977602323
 phone:playboy beer garden zirakpur|918500664000
 phone:power star batteries|919843941567
 phone:prajya raithu bazzar|919849055029
@@ -1367,6 +1438,7 @@ phone:punchiri dental clinic|914812422127
 phone:purohit chavana and sweet mart|919824013574
 phone:qsan sanitarywares and cp fittings kakkanad|914842974444
 phone:queen cosmetics|9045466000
+phone:raghu gastero liver clinic|6305814574
 phone:rainbow blood bank|7126636666
 phone:raj medical store|919755585552
 phone:raj pollution testing centre|919947922405
@@ -1404,6 +1476,8 @@ phone:siachen|9419810534
 phone:sipor phc|2761272630
 phone:sk self drive cars tirupati|918333983402
 phone:somanahalli phc|08175272930
+phone:sony electronics|919866091037
+phone:sri bar|919822383795
 phone:sri datta jali maker|9823296225
 phone:sri ganesh bakery|924262260
 phone:sri vinaayaka hotel|919912720577
@@ -1417,6 +1491,7 @@ phone:sub district rural hospital blood bank|7133272072
 phone:sunil service station|1800222725
 phone:suraj electricals|919555120575
 phone:taluk supply office pathanapuram|914752350020
+phone:taluk supply office|914828202543
 phone:thai moogambigai blood bank and clinical laboratory|4522535685
 phone:thalassery restaurant|918032713030
 phone:the chocolate confectionery|918884918744
@@ -1436,7 +1511,9 @@ phone:varshaa motors|918754429660
 phone:varuna phc|08212599670
 phone:vettor service co operative bank|914712602756
 phone:vinny s|08026716795
+phone:vishanavi cartering|919246497039
 phone:westend eye hospitals|919288605411
+phone:world of hearing|919822139140
 phone:zina cottage|919496822163
 way/1324432333
 way/754019042
